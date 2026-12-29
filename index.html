@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Théorie en français</title>
+<meta name="description" content="Entraînement gratuit et non officiel pour l'examen théorique de conduite israélien, en français.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 4h28L16 29z' fill='%23fff' stroke='%23d1121f' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#14171c);--ink:light-dark(#14181f,#f1f3f6);--soft:light-dark(#59616e,#a9b1bd);
+--panel:light-dark(#f1f3f6,#20252d);--line:light-dark(#cfd5de,#3a424e);--blue:#0b55b0;--link:light-dark(#0b55b0,#83b8ff);
+--ok:light-dark(#0b6b3a,#7fdca6);--okbg:light-dark(#dff5e7,#123824);--no:light-dark(#b3141f,#ff9da3);--nobg:light-dark(#fde5e6,#451a1e);--sun:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+header{background:var(--blue);color:#fff}
+.in{max-width:980px;margin-inline:auto;padding-inline:20px}
+header .in{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding-block:14px}
+header a{color:#fff;text-decoration:none}
+.brand{font-size:22px;font-weight:700;margin-right:auto}
+header{position:relative;z-index:5}
+nav{position:absolute;top:100%;right:max(12px,calc((100% - 980px)/2));width:min(300px,calc(100% - 24px));background:var(--bg);border:1px solid var(--line);border-radius:0 0 14px 14px;box-shadow:0 14px 34px #0005;padding:8px}
+nav[hidden]{display:none}
+nav a{display:flex;justify-content:space-between;padding:12px 14px;border-radius:8px}
+header nav a{color:var(--ink)}
+nav a:hover,nav a.on{background:var(--panel)}
+nav a.on{font-weight:700}
+.badge{background:var(--sun);color:#14181f;border-radius:99px;padding:0 9px;font-size:15px;font-weight:700}
+.why{border-left:5px solid var(--link);background:var(--panel);padding:12px 16px;border-radius:8px;margin:14px 0;max-width:none}
+main{padding-block:28px 60px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 12px}
+p{max-width:68ch;margin:0 0 14px}
+.soft{color:var(--soft);font-size:15px}
+button,select,input{font:inherit;color:inherit}
+button,.btn{min-height:46px;padding:9px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink);text-decoration:none;display:inline-block}
+.main{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #14181f}
+select,input[type=search]{min-height:46px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);max-width:100%}
+input[type=search]{width:100%}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
+label{display:flex;gap:8px;align-items:center}
+input[type=checkbox]{width:20px;height:20px}
+.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.cat{display:block;padding:18px 20px;border-radius:14px;background:var(--panel);color:var(--ink);text-decoration:none;border:2px solid transparent}
+.cat:hover{border-color:var(--link)}
+.cat b{font-size:20px;display:block}
+.cat .row{margin:12px 0 0}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:12px 0 6px;overflow:hidden;display:flex}
+.bar i{background:light-dark(#168a4d,#4cc07f)}.bar u{background:light-dark(#d1303a,#f0646d)}
+.q{font-size:clamp(20px,3vw,25px);line-height:1.35;font-weight:600;margin:14px 0 18px;max-width:none}
+.pic{display:block;max-width:100%;width:440px;border-radius:10px;background:#fff;margin:0 0 18px}
+.ans{display:grid;gap:10px;margin:0}
+.ans button{display:flex;gap:14px;text-align:left;padding:13px 16px;width:100%;border-width:2px}
+.ans button:not(:disabled):hover{border-color:var(--link)}
+.ans button:disabled{opacity:1}
+.ans em{font-style:normal;font-weight:700;color:var(--soft)}
+.ans .pick{border-color:var(--link);background:var(--panel)}
+.ans .good{border-color:var(--ok);background:var(--okbg)}
+.ans .bad{border-color:var(--no);background:var(--nobg)}
+.fb{font-weight:600;margin:16px 0 0;min-height:1.6em}.fb.g{color:var(--ok)}.fb.b{color:var(--no)}
+.he{direction:rtl;text-align:right;background:var(--panel);border-radius:10px;padding:12px 16px;margin:14px 0;max-width:none}
+.note{border:1px solid var(--line);border-left:5px solid var(--sun);border-radius:8px;padding:12px 16px;margin:14px 0;max-width:none}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0}
+.dots button{min-height:44px;width:44px;padding:0;font-size:15px}
+.dots .done{background:var(--panel);border-color:var(--link)}.dots .cur{background:var(--blue);color:#fff}
+.time{font-variant-numeric:tabular-nums;font-weight:700;font-size:20px}
+.item{border-top:1px solid var(--line);padding:18px 0}
+.item li.good{color:var(--ok);font-weight:600}.item li.bad{color:var(--no)}
+footer{border-top:1px solid var(--line);padding-block:20px 40px}
+a{color:var(--link)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+#theme,#menu{background:#ffffff2e;border-color:#ffffff80;color:#fff;width:46px;padding:0;display:grid;place-items:center}#theme svg,#menu svg{width:24px;height:24px}header .in{flex-wrap:nowrap;gap:10px}
+.bar s{background:light-dark(#e0a800,#ffd23f)}
+.chaps{list-style:none;margin:0;padding:0}
+.chaps a{display:grid;grid-template-columns:2.2em minmax(0,1fr) minmax(90px,30%);gap:4px 12px;align-items:center;padding:12px 4px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.chaps a:hover b{text-decoration:underline}
+.chaps .bar{margin:0}.chaps .soft{grid-column:2/-1}
+.page .item:first-child{border-top:0}
+.rep{border-left:5px solid var(--ok);background:var(--okbg);padding:12px 16px;border-radius:8px;margin:0 0 14px;max-width:none}
+.marks{display:flex;flex-wrap:wrap;gap:8px}
+.marks button{font-size:15px;padding:8px 14px}
+.marks [aria-pressed=true]{font-weight:700;border-width:2px;border-color:var(--link);background:var(--panel)}
+.marks [data-mark=k][aria-pressed=true]{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.marks [data-mark=p][aria-pressed=true]{border-color:light-dark(#8a6100,#ffd23f);background:light-dark(#fff3cc,#3d3210);color:light-dark(#6b4b00,#ffe08a)}
+.signs{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin:16px 0}
+.signs>:first-child{grid-column:1/-1}
+section.cat{display:flex;flex-direction:column}section.cat .bar{margin-top:auto;flex:none}
+@media(max-width:640px){.signs.wide{grid-template-columns:1fr}}
+</style>
+<script>try { const t = JSON.parse(localStorage.getItem('theorie-fr')).theme; if (t) document.documentElement.dataset.theme = t } catch {}</script>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="#">Théorie en français</a>
+<button id="theme" aria-label="Changer de mode"></button><button id="menu" aria-label="Menu" title="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M3.5 6h17M3.5 12h17M3.5 18h17"/></svg></button></div>
+<nav id="nav" hidden><a href="#">Accueil</a><a href="#livre">Livre</a><a href="#panneaux">Les panneaux</a><a href="#examen">Examen blanc</a><a href="#erreurs">Mes révisions</a><a href="#recherche">Recherche</a><a href="#sauvegarde">Sauvegarde</a></nav></header>
+<main class="in" id="app"><p>Chargement des questions…</p></main>
+<footer class="in soft">Site d'entraînement non officiel. Questions : ministère israélien des Transports,
+<a href="https://www.gov.il/fr/departments/dynamiccollectors/theoryexamhe_data?skip=0">gov.il</a> et <a href="https://data.gov.il/dataset/tqfr">data.gov.il</a>, fichier français de décembre 2021, licence Creative Commons Attribution. La loi a pu changer depuis : vérifiez les points importants auprès du ministère. Les explications (« Pourquoi ? ») et les notes de traduction ont été rédigées pour ce site avec l'aide d'une IA ; elles ne sont pas officielles.</footer>
+<script src="questions.js"></script>
+<script src="signs.js"></script>
+<script src="topics.js"></script>
+<script src="explications.js"></script>
+<script>
+{
+const QS = window.QUESTIONS, byId = new Map(QS.map(q => [q.id, q]));
+QS.sort((a, b) => a.id.localeCompare(b.id));
+const CATS = ['Code de la route', 'Panneaux', 'Sécurité', 'Connaissance du véhicule'];
+// Labels shown on the official gov.il page; the keys are the values in the data file.
+const LABEL = {'Code de la route':'Les règles de conduite', 'Panneaux':'Les panneaux', 'Sécurité':'La sécurité', 'Connaissance du véhicule':'La connaissance du véhicule'};
+const LIC = {B:'B – voiture', A:'A – moto', '1':'1 – tracteur', C1:'C1 – camion léger', C:'C – poids lourd', D:'D – transport public'};
+const SIGNS = {
+  tous: {name:'Tous les panneaux', what:'Les quatre familles mélangées, comme à l’examen.', how:''},
+  obligation: {name:'Obligations et interdictions', what:'Ce que vous devez respecter : ordres, interdictions, priorité et transports publics.', how:'Surtout des ronds rouges ou bleus, le triangle inversé et l’octogone. Attention : certains panneaux carrés obligent aussi, comme le passage piéton (306) ou la voie de bus.'},
+  danger: {name:'Avertissements', what:'Un danger, un changement ou des travaux devant vous : ralentissez et préparez-vous.', how:'Triangles à bord rouge, pointe en haut, et tout ce qui est orange (travaux).'},
+  info: {name:'Informations', what:'Directions, services, stationnement et type de route.', how:'Carrés et rectangles bleus, verts ou blancs.'},
+  feux: {name:'Feux et marquages au sol', what:'Feux de circulation, signaux de voie, lignes, flèches et bordures peintes.', how:'Pas un panneau classique : une lumière, ou de la peinture sur la chaussée et les bordures.'}
+};
+const signs = g => pool().filter(q => q.cat === 'Panneaux' && (g === 'tous' || signGroup(q) === g));
+const EXAM = {n:30, pass:26, min:40};
+const KEY = 'theorie-fr';
+const S = Object.assign({done:{}, lic:'B', he:false, show:'new', count:'30', exams:[], mark:{}, theme:'', hide:false, only:'all', book:'', srs:null, saved:0}, (() => { try { return JSON.parse(localStorage.getItem(KEY)) } catch { return null } })());
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)) } catch {} };
+const app = document.getElementById('app');
+// Spaced review: a missed question comes back after 1 day, then 3, then 7; the third success on its day retires it.
+const STEPS = [1, 3, 7];
+const today = () => { const d = new Date(); return Math.floor((d - d.getTimezoneOffset() * 6e4) / 864e5) };
+const oldErrors = done => Object.fromEntries(Object.keys(done).filter(id => done[id] === 0).map(id => [id, {n:0, d:today()}]));
+if (!S.srs) S.srs = oldErrors(S.done);
+function record(q, ok) {
+  S.done[q.id] = ok ? 1 : 0;
+  const r = S.srs[q.id];
+  if (!ok) S.srs[q.id] = {n:0, d:today() + STEPS[0]};
+  else if (r && r.d <= today()) { if (++r.n >= STEPS.length) delete S.srs[q.id]; else r.d = today() + STEPS[r.n] }
+}
+const errors = () => pool().filter(q => S.srs[q.id]);
+const due = () => errors().filter(q => S.srs[q.id].d <= today());
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const pool = () => QS.filter(q => !S.lic || q.lic.includes(S.lic));
+const shown = q => S.show === 'all' || (S.show === 'bad' ? S.done[q.id] === 0 : !(q.id in S.done));
+const slug = c => encodeURIComponent(c);
+let keys = null, timer = null, exam = null;
+
+const licSelect = () => `<label>Permis <select id="lic"><option value="">Tous</option>${Object.entries(LIC).map(([k, v]) => `<option value="${k}"${k === S.lic ? ' selected' : ''}>${v}</option>`).join('')}</select></label>`;
+const heBox = () => `<label><input type="checkbox" id="he"${S.he ? ' checked' : ''}> Afficher l'hébreu</label>`;
+function bind(redraw) {
+  const l = document.getElementById('lic'), h = document.getElementById('he');
+  if (l) l.onchange = () => { S.lic = l.value; save(); redraw() };
+  if (h) h.onchange = () => { S.he = h.checked; save(); redraw() };
+}
+const pic = q => q.img ? `<img class="pic" src="img/${esc(q.img)}" alt="Illustration de la question ${q.id}">` : '';
+const heb = (q, answer) => S.he && q.hq ? `<p class="he" lang="he">${esc(q.hq)}${answer && q.ha ? `<br><b>${esc(q.ha)}</b>` : ''}</p>` : '';
+const note = q => FLAGS[q.id] ? `<p class="note"><b>Note de traduction.</b> ${esc(FLAGS[q.id])}</p>` : '';
+const why = q => EXPL[q.id] ? `<p class="why"><b>Pourquoi ?</b> ${esc(EXPL[q.id])}</p>` : '';
+
+// Day / night. Follows the device until the reader chooses.
+const MOON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>';
+const SUN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></svg>';
+const themeBtn = document.getElementById('theme'), sysDark = matchMedia('(prefers-color-scheme: dark)');
+const isDark = () => S.theme ? S.theme === 'dark' : sysDark.matches;
+const showTheme = () => { if (S.theme) document.documentElement.dataset.theme = S.theme; else delete document.documentElement.dataset.theme; const label = isDark() ? 'Passer en mode jour' : 'Passer en mode nuit'; themeBtn.innerHTML = isDark() ? SUN : MOON; themeBtn.title = label; themeBtn.setAttribute('aria-label', label) };
+themeBtn.onclick = () => { S.theme = isDark() ? 'light' : 'dark'; save(); showTheme() };
+sysDark.addEventListener('change', showTheme);
+showTheme();
+
+// The book: parts > chapters. Question lists are in topics.js; the sign chapters reuse signs.js.
+const PARTS = [
+  ['Les bases', {regles:'Notions de base et définitions', permis:'Permis, documents et sanctions', volant:'Au volant : installation, départ et observation'}],
+  ['Circuler', {priorite:'Priorité et intersections', voies:'Voies, virages et demi-tours', depassement:'Dépassement', vitesse:'Vitesse', distance:'Distances et freinage', arret:'Arrêt et stationnement', rail:'Passages à niveau'}],
+  ['Les panneaux', {'p-obligation':SIGNS.obligation.name, 'p-danger':SIGNS.danger.name, 'p-info':SIGNS.info.name, 'p-feux':SIGNS.feux.name}],
+  ['Sécurité', {pietons:'Piétons, enfants et cyclistes', dangers:'Repérer les dangers', eclairage:'Éclairage, nuit et klaxon', conditions:'Routes difficiles : pluie, pentes, virages', alcool:'Alcool, fatigue et distractions', passagers:'Ceintures, sièges et passagers', accident:'Accidents, pannes et secours'}],
+  ['Le véhicule', {pneus:'Pneus et roues', mecanique:'Mécanique, équipement et entretien', chargement:'Chargement et remorques'}],
+  ['Véhicules particuliers', {camion:'Camions et poids lourds', bus:'Autobus et transport scolaire', taxi:'Taxis', moto:'Motos', tracteur:'Tracteurs et tout-terrain'}]
+];
+const CHAPS = Object.assign({}, ...PARTS.map(p => p[1]));
+const topicOf = new Map(Object.entries(window.TOPICS).flatMap(([k, ids]) => ids.split(' ').map(id => [id, k])));
+const chapOf = q => q.cat === 'Panneaux' ? 'p-' + signGroup(q) : topicOf.get(q.id);
+const inChap = k => pool().filter(q => chapOf(q) === k);
+const openChaps = () => { const has = new Set(pool().map(chapOf)); return Object.keys(CHAPS).filter(k => has.has(k)) };
+const MARKS = {n:'Pas encore', p:'À pratiquer', k:'Appris'}, PAGE = 10;
+const markOf = q => S.mark[q.id] || 'n';
+const marks = q => `<div class="marks" role="group" aria-label="Mon avancement" data-id="${q.id}">${Object.entries(MARKS).map(([k, v]) => `<button data-mark="${k}" aria-pressed="${markOf(q) === k}">${v}</button>`).join('')}</div>`;
+const tally = l => ({k:l.filter(q => markOf(q) === 'k').length, p:l.filter(q => markOf(q) === 'p').length, n:l.length});
+const markBar = t => `<span class="bar"><i style="width:${t.n ? t.k / t.n * 100 : 0}%"></i><s style="width:${t.n ? t.p / t.n * 100 : 0}%"></s></span>`;
+const markText = t => `${t.n} questions · ${t.k} apprises · ${t.p} à pratiquer`;
+let onMark = null;
+const setMark = (id, m) => {
+  if (m === 'n') delete S.mark[id]; else S.mark[id] = m;
+  app.querySelectorAll(`.marks[data-id="${id}"] button`).forEach(b => b.setAttribute('aria-pressed', b.dataset.mark === m));
+};
+app.addEventListener('click', e => {
+  const b = e.target.closest('[data-mark]'); if (!b) return;
+  setMark(b.parentNode.dataset.id, b.dataset.mark); save(); if (onMark) onMark();
+});
+
+// "All / none of the answers are correct" means nothing without the other choices.
+const refersToOthers = q => /r[ée]ponses/i.test(q.a[q.c]) && /תשובות/.test(q.ha || '');
+function bookHome() {
+  const open = new Set(openChaps()), all = tally(pool()), [bk, bp] = S.book.split('/');
+  let n = 0;
+  app.innerHTML = `<h1>Apprendre comme dans un livre</h1><p>Lisez les questions et leurs réponses chapitre par chapitre, dans l'ordre. Pour chacune, notez si vous l'avez apprise ou si vous voulez la pratiquer.</p>
+  <div class="row">${licSelect()}${open.has(bk) ? `<a class="btn main" href="#livre/${S.book}">Reprendre : ${CHAPS[bk]}, page ${bp}</a>` : ''}${all.p ? `<a class="btn" href="#pratique/marques">Pratiquer mes questions marquées (${all.p})</a>` : ''}</div>
+  ${markBar(all)}<p class="soft">${markText(all)}</p>
+  ${PARTS.map(([name, ch]) => { const ks = Object.keys(ch).filter(k => open.has(k)); return ks.length ? `<h2>${name}</h2><ol class="chaps">${ks.map(k => { const t = tally(inChap(k)); return `<li><a href="#livre/${k}/1"><span>${++n}</span><b>${ch[k]}</b>${markBar(t)}<span class="soft">${markText(t)}</span></a></li>` }).join('')}</ol>` : '' }).join('')}`;
+  bind(bookHome);
+}
+function bookPage(k, page) {
+  const full = inChap(k), list = full.filter(q => S.only === 'all' || markOf(q) === S.only);
+  const last = Math.max(1, Math.ceil(list.length / PAGE)); page = Math.min(Math.max(1, page || 1), last);
+  const part = list.slice((page - 1) * PAGE, page * PAGE), order = openChaps(), at = order.indexOf(k);
+  const to = (label, c, p, cls = '') => `<a class="btn ${cls}" href="#livre/${c}/${p}">${label}</a>`;
+  const prev = page > 1 ? to('Page précédente', k, page - 1) : order[at - 1] ? to('Chapitre précédent', order[at - 1], 1) : '';
+  const next = page < last ? to('Page suivante', k, page + 1, 'main') : order[at + 1] ? to(`Chapitre suivant : ${CHAPS[order[at + 1]]}`, order[at + 1], 1, 'main') : '';
+  if (full.length) { S.book = `${k}/${page}`; save() }
+  app.innerHTML = `<p class="soft"><a href="#livre">Table des matières</a></p><h1>${CHAPS[k]}</h1><div id="prog"></div>
+  <div class="row">${licSelect()}<label>Afficher <select id="only">${Object.entries({all:'Toutes', ...MARKS}).map(([v, t]) => `<option value="${v}"${S.only === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label>
+  <label><input type="checkbox" id="hide"${S.hide ? ' checked' : ''}> Cacher les réponses</label>${heBox()}</div>
+  <div class="row"><a class="btn" href="#pratique/${k}">S'exercer sur ce chapitre</a></div>
+  <div class="page">${part.length ? part.map(q => `<article class="item"><div class="soft">n° ${q.id}</div><p class="q">${esc(q.q)}</p>${pic(q).replace('<img', '<img loading="lazy"')}${heb(q, !S.hide)}
+    ${S.hide ? `<button data-see="${q.id}">Voir la réponse</button>` : ''}<div class="sol" id="r${q.id}"${S.hide ? ' hidden' : ''}><p class="rep"><span dir="auto">${esc(q.a[q.c])}</span>${refersToOthers(q) ? q.a.filter((_, i) => i !== q.c).map(a => `<br>– ${esc(a)}`).join('') : ''}</p>${note(q)}${why(q)}</div>${marks(q)}</article>`).join('') : '<p>Aucune question avec ce choix dans ce chapitre.</p>'}</div>
+  ${part.length ? '<div class="row"><button id="allk">Marquer toute la page comme apprise</button></div>' : ''}
+  <div class="row">${prev}<span class="soft">Page ${page} sur ${last}</span>${next}</div>`;
+  onMark = () => { const t = tally(full); document.getElementById('prog').innerHTML = `${markBar(t)}<p class="soft">${markText(t)}</p>` };
+  onMark();
+  const again = () => bookPage(k, 1);
+  document.getElementById('lic').onchange = e => { S.lic = e.target.value; save(); again() };
+  document.getElementById('only').onchange = e => { S.only = e.target.value; save(); again() };
+  document.getElementById('hide').onchange = e => { S.hide = e.target.checked; save(); bookPage(k, page) };
+  document.getElementById('he').onchange = e => { S.he = e.target.checked; save(); bookPage(k, page) };
+  app.querySelectorAll('[data-see]').forEach(b => b.onclick = () => { document.getElementById('r' + b.dataset.see).hidden = false; b.remove() });
+  const all = document.getElementById('allk');
+  if (all) all.onclick = () => { part.forEach(q => setMark(q.id, 'k')); save(); onMark() };
+}
+
+function home() {
+  const p = pool(), ok = p.filter(q => S.done[q.id] === 1).length;
+  app.innerHTML = `<h1>Préparez l'examen théorique israélien</h1>
+  <p>Les ${p.length.toLocaleString('fr')} questions officielles${S.lic ? ` du permis ${S.lic}` : ''}, dans les quatre catégories du ministère. Vous en maîtrisez ${ok.toLocaleString('fr')}.</p>
+  <div class="row">${licSelect()}<a class="btn main" href="#examen">Passer un examen blanc</a>${due().length ? `<a class="btn" href="#erreurs/jour">Réviser aujourd'hui (${due().length})</a>` : ''}</div>
+  <h2>Apprendre par sujet</h2><div class="cats"><a class="cat" href="#livre"><b>Le livre</b>${markBar(tally(p))}<span class="soft">${openChaps().length} chapitres dans l'ordre · ${markText(tally(p))}</span></a></div>
+  <h2>Étudier par catégorie</h2><div class="cats">${CATS.map(c => {
+    const l = p.filter(q => q.cat === c), g = l.filter(q => S.done[q.id] === 1).length, b = l.filter(q => S.done[q.id] === 0).length;
+    return `<a class="cat" href="#${c === 'Panneaux' ? 'panneaux' : 'etude/' + slug(c)}"><b>${LABEL[c]}</b><span class="bar"><i style="width:${l.length ? g / l.length * 100 : 0}%"></i><u style="width:${l.length ? b / l.length * 100 : 0}%"></u></span><span class="soft">${l.length} questions · ${g} réussies · ${b} à revoir</span></a>` }).join('')}</div>
+  ${S.exams.length ? `<h2>Derniers examens blancs</h2><ul>${S.exams.slice(-5).reverse().map(e => `<li>${new Date(e.t).toLocaleDateString('fr')} : ${e.s} / ${EXAM.n}, ${e.s >= EXAM.pass ? 'réussi' : 'échoué'}${e.lic ? ` (permis ${e.lic})` : ''}</li>`).join('')}</ul>` : ''}
+  ${Object.keys(S.done).length || Object.keys(S.mark).length ? '<div class="row"><button id="reset">Effacer ma progression</button></div>' : ''}`;
+  bind(home);
+  const r = document.getElementById('reset');
+  if (r) r.onclick = () => { if (confirm('Effacer toutes vos réponses, vos résultats et vos marques du livre ?')) { S.done = {}; S.exams = []; S.mark = {}; S.book = ''; S.srs = {}; save(); home() } };
+}
+
+function signsHome() {
+  app.innerHTML = `<h1>Les panneaux</h1><p>Étudiez avec correction immédiate, ou testez-vous et voyez la correction à la fin. Le test se fait sans limite de temps.</p>
+  <div class="row">${licSelect()}<label>Questions par test <select id="count">${[['30', '30 au hasard'], ['all', 'Toutes']].map(([k, v]) => `<option value="${k}"${S.count === k ? ' selected' : ''}>${v}</option>`).join('')}</select></label></div>
+  <div class="signs wide">${Object.entries(SIGNS).map(([k, g]) => {
+    const l = signs(k), ok = l.filter(q => S.done[q.id] === 1).length, bad = l.filter(q => S.done[q.id] === 0).length;
+    return `<section class="cat"><b>${g.name}</b><p>${g.what}</p>${g.how ? `<p class="soft">${g.how}</p>` : ''}<span class="bar"><i style="width:${l.length ? ok / l.length * 100 : 0}%"></i><u style="width:${l.length ? bad / l.length * 100 : 0}%"></u></span><span class="soft">${l.length} questions · ${ok} réussies · ${bad} à revoir</span>
+    <div class="row"><a class="btn main" href="#test/${k}">Se tester</a><a class="btn" href="#etude/Panneaux/${k}">Étudier</a></div></section>` }).join('')}</div>`;
+  bind(signsHome);
+  document.getElementById('count').onchange = e => { S.count = e.target.value; save() };
+}
+const shuffle = p => { for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [p[i], p[j]] = [p[j], p[i]] } return p };
+function signsTest(g) {
+  const p = shuffle(signs(g));
+  if (!p.length) return signsHome();
+  exam = {list:S.count === 'all' ? p : p.slice(0, 30), ans:{}, i:0, end:0, lic:S.lic, hash:location.hash, group:g};
+  examRun();
+}
+
+function study(title, get, filters, empty = 'Aucune erreur à revoir pour ce permis.') {
+  let list = [], i = 0, picked = null;
+  const load = () => { list = get(); i = 0; picked = null; draw() };
+  const go = d => { i = Math.max(0, Math.min(list.length - 1, i + d)); picked = null; draw(); scrollTo(0, 0) };
+  const answer = n => {
+    if (picked !== null || !list[i]) return;
+    picked = n; record(list[i], n === list[i].c); save(); draw();
+    document.getElementById('next').focus({preventScroll:true});
+  };
+  function draw() {
+    const q = list[i];
+    const top = `<h1>${title}</h1><div class="row">${licSelect()}${filters ? `<label>Questions <select id="show">${[['new', 'Pas encore vues'], ['bad', 'À revoir'], ['all', 'Toutes']].map(([k, v]) => `<option value="${k}"${S.show === k ? ' selected' : ''}>${v}</option>`).join('')}</select></label>` : ''}${heBox()}</div>`;
+    if (!q) app.innerHTML = top + `<p>${filters ? "Aucune question ici avec ce choix. Choisissez « Toutes » pour recommencer." : empty}</p><a class="btn main" href="#">Retour à l'accueil</a>`;
+    else {
+      const seen = picked !== null, good = picked === q.c;
+      app.innerHTML = top + `<div class="soft">Question ${i + 1} sur ${list.length} · n° ${q.id} · permis ${q.lic.join(', ')}</div>
+      <p class="q">${esc(q.q)}</p>${pic(q)}${heb(q, seen)}
+      <div class="ans">${q.a.map((a, n) => `<button data-n="${n}"${seen ? ' disabled' : ''} class="${seen ? (n === q.c ? 'good' : n === picked ? 'bad' : '') : ''}"><em>${n + 1}</em><span dir="auto">${esc(a)}</span></button>`).join('')}</div>
+      <p class="fb ${seen ? (good ? 'g' : 'b') : ''}" role="status">${seen ? (good ? 'Bonne réponse.' : `Mauvaise réponse. La bonne réponse est la ${q.c + 1}.`) : ''}</p>${seen ? note(q) + why(q) + marks(q) : ''}
+      <div class="row"><button id="prev"${i ? '' : ' disabled'}>Précédente</button><button id="next" class="main"${i < list.length - 1 ? '' : ' disabled'}>Suivante</button></div>`;
+      app.querySelectorAll('.ans button').forEach(b => b.onclick = () => answer(+b.dataset.n));
+      document.getElementById('prev').onclick = () => go(-1);
+      document.getElementById('next').onclick = () => go(1);
+    }
+    const s = document.getElementById('show');
+    if (s) s.onchange = () => { S.show = s.value; save(); load() };
+    const l = document.getElementById('lic'); l.onchange = () => { S.lic = l.value; save(); load() };
+    const h = document.getElementById('he'); h.onchange = () => { S.he = h.checked; save(); draw() };
+  }
+  keys = e => { if (/^[1-4]$/.test(e.key)) answer(+e.key - 1); else if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1) };
+  load();
+}
+
+function reviewHome() {
+  const all = errors(), n = due().length, t = today(), later = {};
+  all.forEach(q => { const d = S.srs[q.id].d - t; if (d > 0) later[d] = (later[d] || 0) + 1 });
+  app.innerHTML = `<h1>Mes révisions</h1><p>Une question ratée revient après 1 jour, puis 3 jours, puis 7 jours. Après trois bonnes réponses aux jours prévus, elle sort de la liste. Une nouvelle erreur la remet au début.</p>
+  <div class="row">${licSelect()}${n ? `<a class="btn main" href="#erreurs/jour">Réviser maintenant (${n})</a>` : ''}${all.length ? `<a class="btn" href="#erreurs/toutes">Revoir toutes mes erreurs (${all.length})</a>` : ''}</div>
+  ${all.length ? (n ? '' : '<p>Rien à réviser aujourd\'hui.</p>') : '<p>Aucune erreur enregistrée pour ce permis.</p>'}
+  ${Object.keys(later).length ? `<h2>À venir</h2><ul>${Object.entries(later).map(([d, c]) => `<li>${d === '1' ? 'Demain' : `Dans ${d} jours`} : ${c} question${c > 1 ? 's' : ''}</li>`).join('')}</ul>` : ''}`;
+  bind(reviewHome);
+}
+
+// Backup file: only known fields with known values are ever read back.
+function cleanBackup(raw) {
+  if (!raw || raw.app !== KEY || typeof raw.data !== 'object' || !raw.data) return null;
+  const d = raw.data, obj = v => v && typeof v === 'object' ? v : {}, int = v => Number.isInteger(v) && v >= 0;
+  const pick = (o, ok, map = v => v) => Object.fromEntries(Object.entries(obj(o)).filter(([id, v]) => byId.has(id) && ok(v)).map(([id, v]) => [id, map(v)]));
+  const oneOf = (v, list, def) => list.includes(v) ? v : def, [ch, pg] = String(d.book || '').split('/');
+  const lics = ['', ...Object.keys(LIC)], done = pick(d.done, v => v === 0 || v === 1);
+  return {done, mark:pick(d.mark, v => v === 'k' || v === 'p'),
+    srs:d.srs ? pick(d.srs, v => v && int(v.n) && v.n < STEPS.length && int(v.d), v => ({n:v.n, d:v.d})) : oldErrors(done),
+    exams:(Array.isArray(d.exams) ? d.exams : []).filter(e => e && int(e.t) && int(e.s) && e.s <= EXAM.n).slice(-50).map(e => ({t:e.t, s:e.s, lic:oneOf(e.lic, lics, '')})),
+    lic:oneOf(d.lic, lics, 'B'), he:d.he === true, hide:d.hide === true, show:oneOf(d.show, ['new', 'bad', 'all'], 'new'), count:oneOf(d.count, ['30', 'all'], '30'),
+    only:oneOf(d.only, ['all', 'n', 'p', 'k'], 'all'), theme:oneOf(d.theme, ['light', 'dark'], ''), book:CHAPS[ch] && /^\d+$/.test(pg) ? `${ch}/${pg}` : '', saved:int(d.saved) ? d.saved : 0};
+}
+const summary = s => `${Object.keys(s.done).length} questions répondues, ${Object.keys(s.mark).length} marquées dans le livre, ${s.exams.length} examens blancs`;
+function backup(msg = '') {
+  app.innerHTML = `<h1>Sauvegarde</h1><p>Votre progression est enregistrée seulement dans ce navigateur. Téléchargez-la pour ne pas la perdre, ou pour la reprendre sur un autre appareil.</p>
+  <p>Ici : ${summary(S)}.</p><p class="soft">${S.saved ? `Dernière sauvegarde : ${new Date(S.saved).toLocaleDateString('fr')}.` : 'Pas encore de sauvegarde.'}</p>
+  <div class="row"><button class="main" id="exp">Télécharger ma progression</button><button id="imp">Restaurer depuis un fichier</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+  <p role="status" id="msg"><b>${msg}</b></p>`;
+  const file = document.getElementById('file');
+  document.getElementById('exp').onclick = () => {
+    S.saved = Date.now(); save();
+    const d = new Date(), a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({app:KEY, v:1, data:S})], {type:'application/json'}));
+    a.download = `theorie-fr-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}.json`;
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    backup('Fichier téléchargé.');
+  };
+  document.getElementById('imp').onclick = () => file.click();
+  file.onchange = async () => {
+    if (file.files[0]) restore(await file.files[0].text());
+  };
+}
+function restore(text) {
+  let d = null; try { d = cleanBackup(JSON.parse(text)) } catch {}
+  if (!d) return backup('Ce fichier n\'est pas une sauvegarde de ce site. Rien n\'a été changé.');
+  if (!confirm(`Remplacer votre progression actuelle (${summary(S)}) par celle du fichier (${summary(d)}) ?`)) return;
+  Object.assign(S, d); save(); showTheme(); backup('Progression restaurée.');
+}
+
+function examIntro() {
+  app.innerHTML = `<h1>Examen blanc</h1><p>Comme à l'examen officiel : ${EXAM.n} questions tirées au hasard dans la banque, ${EXAM.min} minutes, et au moins ${EXAM.pass} bonnes réponses. La correction s'affiche à la fin.</p><p class="soft">Règles vérifiées le 29.12.2026 sur <a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license">gov.il</a>. Le ministère ne publie pas de répartition fixe par sujet.</p>
+  <div class="row">${licSelect()}<button class="main" id="start">Commencer</button></div>`;
+  bind(examIntro);
+  document.getElementById('start').onclick = () => {
+    exam = {list:shuffle(pool()).slice(0, EXAM.n), ans:{}, i:0, end:Date.now() + EXAM.min * 6e4, lic:S.lic, hash:'#examen'};
+    examRun();
+  };
+}
+function examRun() {
+  const tick = () => {
+    if (!exam.end) return;
+    const s = Math.max(0, Math.round((exam.end - Date.now()) / 1000)), t = document.getElementById('time');
+    if (t) t.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    if (!s) finish();
+  };
+  const go = n => { exam.i = Math.max(0, Math.min(exam.list.length - 1, n)); draw() };
+  const answer = n => { exam.ans[exam.i] = n; draw() };
+  function draw() {
+    const q = exam.list[exam.i], n = Object.keys(exam.ans).length;
+    app.innerHTML = `${exam.group ? `<h1>${SIGNS[exam.group].name}</h1>` : ''}<div class="row">${exam.end ? '<span class="time" id="time"></span>' : ''}<span class="soft">Question ${exam.i + 1} sur ${exam.list.length} · ${n} répondues</span></div>
+    <p class="q">${esc(q.q)}</p>${pic(q)}
+    <div class="ans">${q.a.map((a, k) => `<button data-n="${k}" aria-pressed="${exam.ans[exam.i] === k}" class="${exam.ans[exam.i] === k ? 'pick' : ''}"><em>${k + 1}</em><span dir="auto">${esc(a)}</span></button>`).join('')}</div>
+    <div class="row"><button id="prev"${exam.i ? '' : ' disabled'}>Précédente</button><button id="next" class="main"${exam.i < exam.list.length - 1 ? '' : ' disabled'}>Suivante</button><button id="end">Terminer</button></div>
+    ${exam.list.length > 60 ? '' : `<div class="dots">${exam.list.map((_, k) => `<button data-k="${k}" aria-label="Question ${k + 1}" class="${k === exam.i ? 'cur' : k in exam.ans ? 'done' : ''}">${k + 1}</button>`).join('')}</div>`}`;
+    app.querySelectorAll('.ans button').forEach(b => b.onclick = () => answer(+b.dataset.n));
+    app.querySelectorAll('.dots button').forEach(b => b.onclick = () => go(+b.dataset.k));
+    document.getElementById('prev').onclick = () => go(exam.i - 1);
+    document.getElementById('next').onclick = () => go(exam.i + 1);
+    document.getElementById('end').onclick = () => { const left = exam.list.length - Object.keys(exam.ans).length; if (!left || confirm(`Il reste ${left} question(s) sans réponse. Terminer quand même ?`)) finish() };
+    tick();
+  }
+  keys = e => { if (/^[1-4]$/.test(e.key)) answer(+e.key - 1); else if (e.key === 'ArrowRight') go(exam.i + 1); else if (e.key === 'ArrowLeft') go(exam.i - 1) };
+  clearInterval(timer); timer = setInterval(tick, 500);
+  draw();
+}
+function finish() {
+  clearInterval(timer); keys = null;
+  const {list, ans, lic, group} = exam; exam = null;
+  let s = 0;
+  list.forEach((q, i) => { const ok = ans[i] === q.c; if (ok) s++; if (i in ans) record(q, ok) });
+  if (!group) S.exams.push({t:Date.now(), s, lic}); S.exams = S.exams.slice(-50); save();
+  const wrong = list.map((q, i) => [q, ans[i]]).filter(([q, a]) => a !== q.c);
+  app.innerHTML = `<h1>${group ? SIGNS[group].name : s >= EXAM.pass ? 'Réussi' : 'Échoué'} : ${s} sur ${list.length}</h1><p>${group ? `${Math.round(s / list.length * 100)} % de bonnes réponses.` : `Il fallait au moins ${EXAM.pass} bonnes réponses.`}</p>
+  <div class="row"><button class="main" id="again">${group ? 'Nouveau test' : 'Nouvel examen'}</button><a class="btn" href="${group ? '#panneaux' : '#'}">${group ? 'Les panneaux' : 'Accueil'}</a></div>
+  ${group ? '' : `<h2>Résultat par catégorie</h2><ul>${CATS.map(c => { const l = list.map((q, i) => [q, ans[i]]).filter(([q]) => q.cat === c); return l.length ? `<li>${LABEL[c]} : ${l.filter(([q, a]) => a === q.c).length} sur ${l.length}</li>` : '' }).join('')}</ul>`}
+  ${wrong.length ? `<h2>Questions à revoir</h2>${wrong.map(([q, a]) => card(q, a)).join('')}` : ''}`;
+  document.getElementById('again').onclick = () => group ? signsTest(group) : examIntro();
+  scrollTo(0, 0);
+}
+const card = (q, a) => `<div class="item"><div class="soft">n° ${q.id} · ${esc(LABEL[q.cat])}</div><p class="q">${esc(q.q)}</p>${pic(q).replace('<img', '<img loading="lazy"')}${heb(q, true)}<ol>${q.a.map((t, n) => `<li class="${n === q.c ? 'good' : n === a ? 'bad' : ''}"><span dir="auto">${esc(t)}</span>${n === q.c ? ' (bonne réponse)' : n === a ? ' (votre réponse)' : ''}</li>`).join('')}</ol>${note(q)}${why(q)}</div>`;
+
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’]/g, "'");
+let index = null;
+function search() {
+  index = index || QS.map(q => norm([q.id, q.q, ...q.a, q.hq || ''].join(' ')));
+  app.innerHTML = `<h1>Recherche</h1><input type="search" id="find" aria-label="Rechercher" placeholder="Mot en français ou en hébreu, ou numéro de question"><div class="row">${heBox()}</div><div id="res"></div>`;
+  const f = document.getElementById('find'), res = document.getElementById('res'), h = document.getElementById('he');
+  const run = () => {
+    const w = norm(f.value).split(/\s+/).filter(Boolean);
+    if (!w.length) { res.innerHTML = ''; return }
+    const hit = QS.filter((_, i) => w.every(x => index[i].includes(x)));
+    res.innerHTML = `<p class="soft">${hit.length} résultat(s)${hit.length > 40 ? ', les 40 premiers affichés' : ''}</p>` + hit.slice(0, 40).map(q => card(q)).join('');
+  };
+  f.oninput = run; h.onchange = () => { S.he = h.checked; save(); run() };
+  f.focus();
+}
+
+const menuBtn = document.getElementById('menu'), nav = document.getElementById('nav');
+const openMenu = on => { nav.hidden = !on; menuBtn.setAttribute('aria-expanded', on) };
+const closeMenu = () => openMenu(false);
+menuBtn.onclick = () => openMenu(nav.hidden);
+nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu() });
+document.addEventListener('click', e => { if (!nav.hidden && !e.target.closest('#nav,#menu')) closeMenu() });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !nav.hidden) { closeMenu(); menuBtn.focus() } });
+
+function route() {
+  if (exam && location.hash !== exam.hash && !confirm('Quitter le test en cours ? Vos réponses seront perdues.')) { history.replaceState(null, '', exam.hash); return }
+  if (exam && location.hash === exam.hash) return;
+  exam = null; clearInterval(timer); keys = null; onMark = null; scrollTo(0, 0);
+  const h = location.hash.slice(1);
+  closeMenu();
+  const here = /^(test|etude\/Panneaux)/.test(h) ? 'panneaux' : h.split('/')[0].replace('pratique', 'livre'), n = due().length;
+  document.querySelectorAll('#nav a').forEach(a => {
+    const to = a.getAttribute('href').slice(1);
+    a.classList.toggle('on', to === here);
+    if (to === 'erreurs') a.innerHTML = `Mes révisions${n ? `<span class="badge">${n}</span>` : ''}`;
+  });
+  if (h === 'livre') return bookHome();
+  if (h.startsWith('livre/')) { const [, k, n] = h.split('/'); if (CHAPS[k]) return bookPage(k, parseInt(n, 10)) }
+  if (h === 'pratique/marques') return study('À pratiquer', () => pool().filter(q => markOf(q) === 'p'), false, 'Aucune question marquée « À pratiquer » pour ce permis.');
+  if (h.startsWith('pratique/') && CHAPS[h.slice(9)]) return study(CHAPS[h.slice(9)], () => inChap(h.slice(9)).filter(shown), true);
+  if (h === 'panneaux') return signsHome();
+  const [kind, , g] = h.split('/'), tg = h.slice(5);
+  if (kind === 'test' && SIGNS[tg]) return signsTest(tg);
+  if (kind === 'etude' && h.startsWith('etude/Panneaux/') && SIGNS[g]) return study(SIGNS[g].name, () => signs(g).filter(shown), true);
+  if (h.startsWith('etude/')) {
+    const c = CATS.find(c => slug(c) === h.slice(6) || c === h.slice(6));
+    if (c) return study(LABEL[c], () => pool().filter(q => q.cat === c && shown(q)), true);
+  }
+  if (h === 'examen') return examIntro();
+  if (h === 'erreurs') return reviewHome();
+  if (h === 'erreurs/jour') return study('À réviser aujourd\'hui', due, false, 'Rien à réviser aujourd\'hui pour ce permis.');
+  if (h === 'erreurs/toutes') return study('Toutes mes erreurs', errors, false);
+  if (h === 'sauvegarde') return backup();
+  if (h === 'recherche') return search();
+  home();
+}
+addEventListener('hashchange', route);
+addEventListener('keydown', e => { if (keys && !e.ctrlKey && !e.altKey && !e.metaKey && !/^(INPUT|SELECT)$/.test(e.target.tagName)) keys(e) });
+addEventListener('beforeunload', e => { if (exam) e.preventDefault() });
+route();
+}
+</script>
+</body>
+</html>
